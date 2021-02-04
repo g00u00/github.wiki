@@ -33,7 +33,7 @@ git init
 git config user.name "g00u00"
 git config user.email "g00u00@outlook.com"
 g00u00 g00u00@outlook.com eH...
-git config --list
+git config -l
 git status
 
 git add .
@@ -41,14 +41,18 @@ git add --all
 git status
 
 
-git commit -a 
 git commit -am'message'
-git commit --all -m "--all"
 git status
 
 git remote add origin https://github.com/g00u00/g00u00.github.io.git
 git remote remove origin
 git pull origin master
+git status
+git add .
+git status
+git commit -am"new"
+
+
 ls -lAF tmp
 cat tmp/index.txt
 
