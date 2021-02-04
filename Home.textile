@@ -54,14 +54,21 @@ git commit -am"new"
 
 
 ls -lAF tmp
-cat tmp/index.txt
+cat > tmp/index1.txt
+содержание файла
 
+
+
+git remote remove origin
+git remote add origin https://github.com/g00u00/g04u00.git
+git push origin master  
+
+или
 git push -u origin master  
 или 
 git push --set-upstream  origin master
 
 .ignore
-
 git status 
 git add --all
 git commit --all -m "--all"
